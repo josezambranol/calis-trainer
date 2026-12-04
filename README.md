@@ -1,6 +1,11 @@
 # 🏋️ CalisTrainer — Plataforma de Entrenamiento & Coaching en Casa (PWA + API Spring Boot)
 
 [![CalisTrainer CI](https://github.com/josezambranol/calis-trainer/actions/workflows/ci.yml/badge.svg)](https://github.com/josezambranol/calis-trainer/actions/workflows/ci.yml)
+![Java 21](https://img.shields.io/badge/Java-21%20LTS-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot 3.5](https://img.shields.io/badge/Spring%20Boot-3.5-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![React 19](https://img.shields.io/badge/React-19%20%2B%20TypeScript-61DAFB?style=flat-square&logo=react&logoColor=0b132b)
+![PostgreSQL 16](https://img.shields.io/badge/PostgreSQL-16-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-0b2d6b?style=flat-square)
 
 **CalisTrainer** es una aplicación web progresiva (**PWA**) de entrenamiento personal y calistenia en casa con **100% cero material** (peso corporal, suelo y pared), sobrecarga progresiva adaptativa, coach visual/por voz, modo offline, monetización Freemium y cumplimiento de privacidad **Ley 1581 / GDPR**.
 

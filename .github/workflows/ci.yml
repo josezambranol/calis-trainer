@@ -1,4 +1,4 @@
-name: CalisHome CI
+name: CalisTrainer CI
 
 on:
   push:
