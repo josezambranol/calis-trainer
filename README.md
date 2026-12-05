@@ -9,6 +9,10 @@
 
 **CalisTrainer** es una aplicación web progresiva (**PWA**) de entrenamiento personal y calistenia en casa con **100% cero material** (peso corporal, suelo y pared), sobrecarga progresiva adaptativa, coach visual/por voz, modo offline, monetización Freemium y cumplimiento de privacidad **Ley 1581 / GDPR**.
 
+<p align="center">
+  <img src="./docs/images/calistrainer-preview.png" width="100%" alt="Vista previa de la interfaz Obsidian/Volt de CalisTrainer" />
+</p>
+
 ---
 
 ## 🏗️ Arquitectura del Sistema
